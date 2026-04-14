@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Exercise 2</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="text-white transition-all duration-300" id="body">
+    <!-- Exercise 1: Theme Toggle -->
+    <section class="box p-5 rounded-2xl shadow bg-gray-900 mb-5">
+        <h1 class="text-2xl font-bold mb-3">Exercise 1: Theme Toggle</h1>
+        <h2 class="text-xl font-bold mb-3">1. Theme Toggle</h2>
+        <button id="themeBtn" class="px-4 py-2 bg-blue-500 text-white rounded">Toggle Theme</button>
+    </section>
+
+    <!-- Exercise 2: Progress Bar -->
+    <section class="box p-5 rounded-2xl shadow bg-gray-900 mb-5">
+        <h1 class="text-2xl font-bold mb-3">Exercise 2: Progress Bar</h1>
+        <h2 class="text-xl font-bold mb-3">2. Progress Bar</h2>
+        <div class="w-full bg-gray-200 rounded h-6 overflow-hidden">
+            <div id="progress" class="bg-green-500 h-6 text-white text-center w-0">0%</div>
+        </div>
+        <div class="mt-3 space-x-2">
+            <button id="add" class="px-3 py-1 bg-green-500 text-white rounded">+10%</button>
+            <button id="reset" class="px-3 py-1 bg-red-500 text-white rounded">Reset</button>
+        </div>
+    </section>
+
+
+    <!-- Exercise 3: Filter List -->
+    <section class="box p-5 rounded-2xl shadow bg-gray-900 mb-5">
+        <h1 class="text-2xl font-bold mb-3">Exercise 3: Filter List</h1>
+        <h2 class="text-xl font-bold mb-3">3. Filter List</h2>
+        <input id="search" type="text" placeholder="Search..." class="border p-2 w-full mb-3">
+        <ul id="list" class="space-y-1">
+            <li>Morocco</li>
+            <li>France</li>
+            <li>Spain</li>
+            <li>Germany</li>
+            <li>Italy</li>
+            <li>Brazil</li>
+            <li>Canada</li>
+            <li>Japan</li>
+        </ul>
+    </section>
+
+    <!-- Exercise 4: Event Delegation -->
+    <section class="box p-5 rounded-2xl shadow bg-gray-900 mb-5">
+        <h1 class="text-2xl font-bold mb-3">Exercise 4: Event Delegation</h1>
+        <h2 class="text-xl font-bold mb-3">4. Event Delegation</h2>
+        <button id="addItem" class="mb-3 px-3 py-1 bg-blue-500 text-white rounded">Add Item</button>
+        <ul id="ul" class="space-y-1"></ul>
+    </section>
+
+    <!-- Exercise 5: Accordion -->
+    <section class="box p-5 rounded-2xl shadow bg-gray-900 mb-5">
+        <h1 class="text-2xl font-bold mb-3 text-gray-900">Exercise 5: FAQ Accordion</h1>
+        <h2 class="text-xl font-bold mb-3">5. FAQ Accordion</h2>
+        <div id="faq" class="space-y-2">
+            <div class="border p-2">
+                <button class="w-full text-left font-semibold">Question 1</button>
+                <p class="hidden">Answer 1</p>
+            </div>
+            <div class="border p-2">
+                <button class="w-full text-left font-semibold">Question 2</button>
+                <p class="hidden">Answer 2</p>
+            </div>
+            <div class="border p-2">
+                <button class="w-full text-left font-semibold">Question 3</button>
+                <p class="hidden">Answer 3</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exercise 6: Form Validation -->
+    <section class="box p-5 rounded-2xl shadow bg-gray-900 mb-5">
+        <h1 class="text-2xl font-bold mb-3">Exercise 6: Form Validation</h1>
+        <h2 class="text-xl font-bold mb-3">6. Form Validation</h2>
+        <form id="form" class="space-y-3">
+            <input id="name" placeholder="Name" class="border p-2 w-full">
+            <p class="text-red-500 text-sm" id="errName"></p>
+
+            <input id="email" placeholder="Email" class="border p-2 w-full">
+            <p class="text-red-500 text-sm" id="errEmail"></p>
+
+            <input id="pass" type="password" placeholder="Password" class="border p-2 w-full">
+            <p class="text-red-500 text-sm" id="errPass"></p>
+
+            <input id="confirm" type="password" placeholder="Confirm Password" class="border p-2 w-full">
+            <p class="text-red-500 text-sm" id="errConfirm"></p>
+
+            <button class="px-4 py-2 bg-green-500 text-white rounded">Submit</button>
+            <p id="success" class="text-green-600"></p>
+        </form>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
